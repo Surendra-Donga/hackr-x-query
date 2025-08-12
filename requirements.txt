@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+requests
+python-multipart
+openai
+tqdm
+PyPDF2
+python-docx
+faiss-cpu
+nltk
+pydantic
+python-dotenv
